@@ -28,7 +28,7 @@
   <samp>
     <p>Recent Note</p>
     <a href="https://bepyan.me/post/progressive-blur">웹에서 iOS Progressive Blur 구현하기</a> <sub>26.12.06</sub> <br>
-    <a href="https://bepyan.me/post/liquid-glass-button">CSS로 Liquid Glass 버튼 만들기</a> <sub>26.12.03</sub> <br>
+    <a href="https://bepyan.me/post/liquid-glass-button">웹에서 iOS Liquid Glass 버튼 만들기</a> <sub>26.12.03</sub> <br>
     <a href="https://bepyan.me/post/kill-dev-server">숨겨진 개발서버 정리하기</a> <sub>26.08.14</sub> <br>
     <a href="https://bepyan.me/post/dynamic-subset-font">다이나믹 서브셋 만들기</a> <sub>26.07.30</sub> <br>
   </samp>
