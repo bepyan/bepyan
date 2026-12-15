@@ -28,9 +28,9 @@
   <samp>
     <p>Recent Note</p>
     <a href="https://bepyan.me/post/macos-defaults">코드로 macOS 시스템 설정을 관리하기</a> <sub>26.12.10</sub> <br>
+    <a href="https://bepyan.me/post/web-haptics">웹에서 햅틱 효과 주기</a> <sub>26.12.10</sub> <br>
     <a href="https://bepyan.me/post/progressive-blur">웹에서 iOS Progressive Blur 구현하기</a> <sub>26.12.06</sub> <br>
     <a href="https://bepyan.me/post/liquid-glass-button">웹에서 iOS Liquid Glass 버튼 만들기</a> <sub>26.12.03</sub> <br>
-    <a href="https://bepyan.me/post/kill-dev-server">숨겨진 개발서버 정리하기</a> <sub>26.08.14</sub> <br>
   </samp>
 </div>
 <!-- BLOG-POSTS:END -->
