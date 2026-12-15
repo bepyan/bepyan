@@ -27,10 +27,10 @@
 <div>
   <samp>
     <p>Recent Note</p>
+    <a href="https://bepyan.me/post/git-include-if">Git 커밋 계정이 섞이지 않는 방법</a> <sub>26.12.15</sub> <br>
     <a href="https://bepyan.me/post/macos-defaults">코드로 macOS 시스템 설정을 관리하기</a> <sub>26.12.10</sub> <br>
     <a href="https://bepyan.me/post/web-haptics">웹에서 햅틱 효과 주기</a> <sub>26.12.10</sub> <br>
     <a href="https://bepyan.me/post/progressive-blur">웹에서 iOS Progressive Blur 구현하기</a> <sub>26.12.06</sub> <br>
-    <a href="https://bepyan.me/post/liquid-glass-button">웹에서 iOS Liquid Glass 버튼 만들기</a> <sub>26.12.03</sub> <br>
   </samp>
 </div>
 <!-- BLOG-POSTS:END -->
